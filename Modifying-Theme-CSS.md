@@ -2,6 +2,8 @@
 
 The theme.css file is located in `/css/theme.css`. You should not edit the `bootstrap.min.css` or `syntax.css` files.
 
+Most Changes that you need can be handled by simply changing the css variable that are located at the top of the page. For information about css variable please see: https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties
+
 ## Changing Fonts
 
 
@@ -24,4 +26,4 @@ The theme.css file is located in `/css/theme.css`. You should not edit the `boot
 ***
 *Resources*
 - [Upenn Style Guide Color](https://home.www.upenn.edu/about/styleguide-color-type)
-- 
+- [CSS Variable](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties)
