@@ -13,7 +13,27 @@ respective owners:
 
 3. **Add collaborators and create branches**: Each person on the penn-libraries-jekyll-theme development team created branches of that fork.
 
-4. **Create a Gemfile**: We generated a Gemfile by opening the repository in the command line and ran `touch Gemfile`. We borrowed Gemfile data from another file. Note that this theme requires Ruby 3.4 or above.
+4. **Create a Gemfile**: We generated a Gemfile by opening the repository in the command line and ran `touch Gemfile`. We copy and pasted Gemfile data from another file. Note that this theme requires Ruby 3.4 or above.
+
+```
+source "https://rubygems.org"
+ruby RUBY_VERSION
+
+gem "jekyll", "3.4.3"
+# to use GitHub Pages
+# gem "github-pages", group: :jekyll_plugins
+
+# If you have any plugins, put them here!
+group :jekyll_plugins do
+   gem "jekyll-feed"
+   gem "jekyll-sitemap"
+   gem "jekyll-redirect-from"
+   gem "jekyll-seo-tag"
+end
+
+# Windows does not include zoneinfo files, so bundle the tzinfo-data gem
+gem 'tzinfo-data', platforms: [:mingw, :mswin, :x64_mingw, :jruby]
+```
 
 5. **Update configuration for your new theme**: Then we went into the **_config.yml** and customized it for our theme:
 
