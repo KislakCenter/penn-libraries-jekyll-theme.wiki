@@ -9,6 +9,15 @@ Most Changes that you need can be handled by simply changing the css variable th
 
 ## Changing Colors
 
+```
+:root {
+  --theme-textfont: 'Open Sans',serif;
+  --theme-blue-primary: #01256e;
+  --theme-red-primary: #95001a;
+  --theme-yellow-primary: #f2c100;
+  --theme-orange-primary: #c35a00;
+}
+```
 
 ### Web Accessibility tools
 
