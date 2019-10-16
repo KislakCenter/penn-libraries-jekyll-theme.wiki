@@ -9,7 +9,8 @@ respective owners:
 * images/cc_by_88x31.png - [creative commons](https://creativecommons.org)
 * css/colorful.css - [iwootten/jekyll-syntax](https://github.com/iwootten/jekyll-syntax)
 
-2. **Name your theme**: After we forked the Jekyll Clean repository, we named this fork the Penn Libraries Jekyll Theme.
+2. **Fork and name your theme**: We forked the Jekyll Clean repository, and we named this fork the Penn Libraries Jekyll Theme.
+
 3. **Add collaborators and create branches**: Each person on the penn-libraries-jekyll-theme development team created branches of that fork.
 
 4. **Create a Gemfile**: We generated a Gemfile by opening the repository in the command line and ran "touch Gemfile". We borrowed Gemfile data from another file. Note that this theme requires Ruby 3.4 or above.
