@@ -1,4 +1,4 @@
-# Here's how we started our Penn Libraries Jekyll Theme
+## Here's how we started our Penn Libraries Jekyll Theme
 
 1. We found a theme that uses bootstrap that we wanted to edit: Jekyll Clean
 2. After we forked the Jekyll Clean repository, we named this fork the Penn Libraries Jekyll Theme.
