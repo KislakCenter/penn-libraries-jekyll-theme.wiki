@@ -11,14 +11,18 @@ respective owners:
 
 2. **Name your theme**: After we forked the Jekyll Clean repository, we named this fork the Penn Libraries Jekyll Theme.
 3. **Add collaborators and create branches**: Each person on the penn-libraries-jekyll-theme development team created branches of that fork.
+
 4. **Create a Gemfile**: We generated a Gemfile by opening the repository in the command line and ran "touch Gemfile". We borrowed Gemfile data from another file. Note that this theme requires Ruby 3.4 or above.
-5. Then we went into the **_config.yml** and customized it for our theme:
-`name: Penn Libraries Jekyll Theme
+
+5. **Update configuration for your new theme**: Then we went into the **_config.yml** and customized it for our theme:
+
+```
+name: Penn Libraries Jekyll Theme
 description: Theme for U. Penn Libraries
 baseurl: /penn-libraries
 url: https://demery.github.io/penn-libraries-jekyll-theme
 github: 'demery/penn-libraries-jekyll-theme'
-`
+```
 
 
 
