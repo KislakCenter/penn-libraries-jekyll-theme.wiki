@@ -2,10 +2,10 @@ This page contains use cases for the Penn Libraries custom Jekyll theme.
 
 Assumption: This theme is going to be used by staff/employees of the Penn Libraries.
 
-* Digital Scholarship Staff/Librarians
-* Kislak Digital Project Staffer (or whatever)
-* STEM Subject Librarian
+1. Digital Scholarship Staff/Librarians
+2. Kislak Digital Project Staffer (or whatever)
+3. STEM Subject Librarian
  * Assumption is that documentation is comprehensive and makes the build/setup process as straightforward as possible.
-* Humanities Subject Librarian
+4. Humanities Subject Librarian
  * Assumption is that documentation is comprehensive and makes the build/setup process as straightforward as possible.
-* Library Technology Services Staff
+5. Library Technology Services Staff
