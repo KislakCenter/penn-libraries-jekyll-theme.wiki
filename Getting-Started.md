@@ -1,6 +1,6 @@
 ## How we started the Penn Libraries Jekyll Theme:
 
-1. **Identify a theme**: We found a theme that uses bootstrap that we wanted to edit: [Jekyll Clean](https://github.com/scotte/jekyll-clean) This theme includes the following files which are the properties of their
+1. **Identify a theme**: We found a theme that uses bootstrap that we wanted to edit: [Jekyll Clean](https://github.com/scotte/jekyll-clean). This theme includes the following files which are the properties of their
 respective owners:
 
 * js/bootstrap.min.js - [bootstrap](http://getbootstrap.com)
