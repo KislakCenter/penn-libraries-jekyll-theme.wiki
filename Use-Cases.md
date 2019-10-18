@@ -18,6 +18,7 @@ This page contains use cases for the Penn Libraries custom Jekyll theme. The poi
 4. Humanities Subject Librarian
    - Creating a marketing site for a project or long-term initiative.
    - Hosting an archive of newsletters sent to the librarian's department (librarians typically send some sort of monthly roundup of activities, collection news, and other library-related updates to their communities).
+   - Working with faculty member over the course of a semester, have students create a Jekyll site for blogging about something related to the class (opposed to using something like ourclasssite.wordpress.com). This would open up interesting pedagogical opportunities around teaching git/VCS, GitHub, etc.
 5. Library Technology Services Staff
    - External-facing documentation for various technical projects (plus blogging). 
 
