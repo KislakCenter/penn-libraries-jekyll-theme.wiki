@@ -5,21 +5,21 @@ This page contains use cases for the Penn Libraries custom Jekyll theme. The poi
 * Documentation is comprehensive and makes the build/setup process as straightforward as possible.
 
 ## Use Cases
-**1. Digital Scholarship Staff/Librarians**
+1. Digital Scholarship Staff/Librarians
    - Creating a marketing site for a project or long-term initiative.
    - Creating a digital monograph or other sort of publication. 
    - Creating a blog and set of documentation about a project, long-term initiative, etc.
-**2. Kislak Digital Project Staff**
+2. Kislak Digital Project Staff
    - Creating a small exhibit about a part of the collection or an object.
    - Creating a research tool or guide related to a collection or an object.
    - Creating a marketing site for an event or conference (example: [Modernism - Materiality - Meaning](https://guides.library.upenn.edu/c.php?g=887530&p=6507993)). 
-**3. STEM Subject Librarian**
+3. STEM Subject Librarian
    - Creating a marketing site for a project or long-term initiative.
-**4. Humanities Subject Librarian**
+4. Humanities Subject Librarian
    - Creating a marketing site for a project or long-term initiative.
    - Hosting an archive of newsletters sent to the librarian's department (librarians typically send some sort of monthly roundup of activities, collection news, and other library-related updates to their communities).
    - Working with faculty member over the course of a semester, have students create a Jekyll site for blogging about something related to the class (opposed to using something like ourclasssite.wordpress.com). This would open up interesting pedagogical opportunities around teaching git/VCS, GitHub, etc.
-**5. Library Technology Services Staff**
+5. Library Technology Services Staff
    - External-facing documentation for various technical projects (plus blogging). 
 
 ## Open Questions
