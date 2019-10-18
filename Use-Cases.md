@@ -17,6 +17,7 @@ This page contains use cases for the Penn Libraries custom Jekyll theme. The poi
    - Creating a marketing site for a project or long-term initiative.
 4. Humanities Subject Librarian
    - Creating a marketing site for a project or long-term initiative.
+   - Hosting an archive of newsletters sent to the librarian's department (librarians typically send some sort of monthly roundup of activities, collection news, and other library-related updates to their communities).
 5. Library Technology Services Staff
    - External-facing documentation for various technical projects (plus blogging). 
 
