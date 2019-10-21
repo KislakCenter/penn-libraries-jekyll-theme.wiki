@@ -36,3 +36,4 @@ Most Changes that you need can be handled by simply changing the css variable th
 *Resources*
 - [Upenn Style Guide Color](https://home.www.upenn.edu/about/styleguide-color-type)
 - [CSS Variable](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties)
+- [Designing Accessible Color Systems](https://stripe.com/blog/accessible-color-systems)
