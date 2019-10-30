@@ -11,7 +11,7 @@ respective owners:
 
 2. **Fork and name your theme**: We (Doug Emery) forked the Jekyll Clean repository, and we named this fork the Penn Libraries Jekyll Theme.
 
-3. **Add collaborators and create branches**: Each person on the penn-libraries-jekyll-theme development team created branches of that fork.
+3. **Add collaborators and create branches**: Each person on the penn-libraries-jekyll-theme development team locally created branches of that fork.
 
    `git checkout -b **[name_of_your_new_branch]**`
 
@@ -48,4 +48,3 @@ github: 'demery/penn-libraries-jekyll-theme'
 ```
 
 Once we established a Jekyll site & tested it locally to make sure everything was working properly, we started [modifying the CSS](https://github.com/demery/penn-libraries-jekyll-theme/wiki/Modifying-Theme-CSS) to match University of Pennsylvania branding.
-
