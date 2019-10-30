@@ -47,5 +47,5 @@ url: https://demery.github.io/penn-libraries-jekyll-theme
 github: 'demery/penn-libraries-jekyll-theme'
 ```
 
-
+Once we established a Jekyll site & tested it locally to make sure everything was working properly, we started [modifying the CSS](https://github.com/demery/penn-libraries-jekyll-theme/wiki/Modifying-Theme-CSS) to match University of Pennsylvania branding.
 
