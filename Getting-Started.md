@@ -3,20 +3,21 @@
 1. **Identify a theme**: We found a theme that uses bootstrap that we wanted to edit: [Jekyll Clean](https://github.com/scotte/jekyll-clean). This theme includes the following files which are the properties of their
 respective owners:
 
-* js/bootstrap.min.js - [bootstrap](http://getbootstrap.com)
-* css/bootstrap.min.css - [bootstrap](http://getbootstrap.com)
-* js/jquery.min.js - [jquery](https://jquery.com)
-* images/cc_by_88x31.png - [creative commons](https://creativecommons.org)
-* css/colorful.css - [iwootten/jekyll-syntax](https://github.com/iwootten/jekyll-syntax)
+   * js/bootstrap.min.js - [bootstrap](http://getbootstrap.com)
+   * css/bootstrap.min.css - [bootstrap](http://getbootstrap.com)
+   * js/jquery.min.js - [jquery](https://jquery.com)
+   * images/cc_by_88x31.png - [creative commons](https://creativecommons.org)
+   * css/colorful.css - [iwootten/jekyll-syntax](https://github.com/iwootten/jekyll-syntax)
 
 2. **Fork and name your theme**: We (Doug Emery) forked the Jekyll Clean repository, and we named this fork the Penn Libraries Jekyll Theme.
 
 3. **Add collaborators and create branches**: Each person on the penn-libraries-jekyll-theme development team created branches of that fork.
-`git checkout -b **[name_of_your_new_branch]**`
+
+   `git checkout -b **[name_of_your_new_branch]**`
 
 4. **Create a Gemfile**: We generated a Gemfile by opening the repository in the command line and ran `touch Gemfile`. We copy and pasted Gemfile data from another file. Note that this theme requires Jekyll 3.4 or above.
 
-```
+   ```
 source "https://rubygems.org"
 ruby RUBY_VERSION
 
