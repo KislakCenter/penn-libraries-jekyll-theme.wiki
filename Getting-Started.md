@@ -12,6 +12,7 @@ respective owners:
 2. **Fork and name your theme**: We (Doug Emery) forked the Jekyll Clean repository, and we named this fork the Penn Libraries Jekyll Theme.
 
 3. **Add collaborators and create branches**: Each person on the penn-libraries-jekyll-theme development team created branches of that fork.
+`git checkout -b **[name_of_your_new_branch]**`
 
 4. **Create a Gemfile**: We generated a Gemfile by opening the repository in the command line and ran `touch Gemfile`. We copy and pasted Gemfile data from another file. Note that this theme requires Jekyll 3.4 or above.
 
