@@ -17,7 +17,7 @@ respective owners:
 
 4. **Create a Gemfile**: We generated a Gemfile by opening the repository in the command line and ran `touch Gemfile`. We copy and pasted Gemfile data from another file. Note that this theme requires Jekyll 3.4 or above.
 
-   ```
+```
 source "https://rubygems.org"
 ruby RUBY_VERSION
 
