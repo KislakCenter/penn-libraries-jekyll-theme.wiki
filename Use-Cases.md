@@ -14,7 +14,7 @@ This page contains use cases for the Penn Libraries custom Jekyll theme.
    - Creating a research tool or guide related to a collection or an object.
    - Creating a marketing site for an event or conference (example: [Modernism - Materiality - Meaning](https://guides.library.upenn.edu/c.php?g=887530&p=6507993)). 
 3. STEM Subject Librarian
-   - Be able to display a bibliography or list of resources for patrons. For instance,[this page](Guides.library.upenn.edu/communityhealth/books) contains an embedded Google Spreadsheet. It's hard to find, plus it's buried in a LibGuide. Could be useful to display this in a less awful way and make more user friendly.
+   - Be able to display a bibliography or list of resources for patrons. For instance, [this page](https://guides.library.upenn.edu/communityhealth/books) contains an embedded Google Spreadsheet. It's hard to find, plus it's buried in a LibGuide. Could be useful to display this in a less awful way and make more user friendly.
    - Early career librarian who wants to create an attractive, customizable personal portfolio for patrons and the general public. 
 4. Humanities Subject Librarian
    - Creating a marketing site for a project or long-term initiative.
