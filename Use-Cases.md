@@ -1,4 +1,4 @@
-This page contains use cases for the Penn Libraries custom Jekyll theme. The point is not to
+This page contains use cases for the Penn Libraries custom Jekyll theme.  
 
 ## Assumptions
 * Theme is going to be used by staff/employees of the Penn Libraries.
