@@ -13,7 +13,7 @@ respective owners:
 
 3. **Add collaborators and create branches**: Each person on the penn-libraries-jekyll-theme development team created branches of that fork.
 
-4. **Create a Gemfile**: We generated a Gemfile by opening the repository in the command line and ran `touch Gemfile`. We copy and pasted Gemfile data from another file. Note that this theme requires Ruby 3.4 or above.
+4. **Create a Gemfile**: We generated a Gemfile by opening the repository in the command line and ran `touch Gemfile`. We copy and pasted Gemfile data from another file. Note that this theme requires Jekyll 3.4 or above.
 
 ```
 source "https://rubygems.org"
