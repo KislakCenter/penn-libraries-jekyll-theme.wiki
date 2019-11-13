@@ -1,6 +1,10 @@
 
 
-The theme.css file is located in `/css/theme.css`. You should not edit the `bootstrap.min.css` or `syntax.css` files.
+
+
+
+
+To change the CSS which defines the look and feel of the Jekyll site you can edit the colors and fonts defined in the main css file theme.css. The theme.css file is located in `/css/theme.css`. You should not edit the `bootstrap.min.css` or `syntax.css` files.
 
 Most Changes that you need can be handled by simply changing the css variable that are located at the top of the `theme.css` file. For information about css variable please see: https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties
 
@@ -8,7 +12,11 @@ Most Changes that you need can be handled by simply changing the css variable th
 
 
 ## Changing Colors
+All theme colors are defined as CSS variables at the top of the file. If you would like to edit the colors used in the site you can edit the hex code which defines the color directly at the top so you do not need to find all uses of the variable.  
 
+The colors are defined using the [Upenn style guide colors](https://home.www.upenn.edu/about/styleguide). The main colors used in the file are denoted by '-primary' in the variable name. 
+
+Here is an example of what the top of the theme.css file could look like. 
 ```
 :root {
   --theme-textfont: 'Open Sans',serif;
@@ -19,21 +27,13 @@ Most Changes that you need can be handled by simply changing the css variable th
 }
 ```
 
-TODO: Explain how colors were chosen and assigned to variables
+When choosing theme color is it important to consider color contrast ratios (see:[WebAIM Color Contrast Checker](https://webaim.org/resources/contrastchecker/)).
+
 
 TODO: Explain how to figure out to change CSS for a specific element
 
 ### Web Accessibility tools
-
-
-
-
-
-
-
-
-
-
+[WebAIM Color Contrast Checker](https://webaim.org/resources/contrastchecker/)
 
 
 ***
