@@ -34,6 +34,8 @@ TODO: Explain how to figure out to change CSS for a specific element
 
 ### Web Accessibility tools
 [WebAIM Color Contrast Checker](https://webaim.org/resources/contrastchecker/)
+[Tanaguru Contrast Finder](https://contrast-finder.tanaguru.com/) -- good for recommending better colors
+[WAVE Browswer Extensions](https://wave.webaim.org/extension/)
 
 
 ***
