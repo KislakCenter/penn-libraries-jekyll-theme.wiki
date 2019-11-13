@@ -19,6 +19,10 @@ Most Changes that you need can be handled by simply changing the css variable th
 }
 ```
 
+TODO: Explain how colors were chosen and assigned to variables
+
+TODO: Explain how to figure out to change CSS for a specific element
+
 ### Web Accessibility tools
 
 
