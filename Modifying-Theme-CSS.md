@@ -29,13 +29,13 @@ Here is an example of what the top of the theme.css file could look like.
 When choosing theme color is it important to consider color contrast ratios (see:[WebAIM Color Contrast Checker](https://webaim.org/resources/contrastchecker/)).
 
 
+### How to Change Color of Specific Element
 
 
 
 #### TODO: 
 - [ ] Explain how to figure out to change CSS for a specific element
 - [ ] Font section
-- [ ] Note about rouge syntax highlighter and poor color contrast 
 
 ### Web Accessibility tools
 - [WebAIM Color Contrast Checker](https://webaim.org/resources/contrastchecker/)  
@@ -49,3 +49,4 @@ When choosing theme color is it important to consider color contrast ratios (see
 - [Upenn Style Guide Color](https://home.www.upenn.edu/about/styleguide-color-type) 
 - [CSS Variable](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties) 
 - [Designing Accessible Color Systems](https://stripe.com/blog/accessible-color-systems)
+- [CSS Selector Reference](https://www.w3schools.com/cssref/css_selectors.asp)
