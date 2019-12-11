@@ -41,7 +41,7 @@ When choosing theme color is it important to consider color contrast ratios (see
 - [WebAIM Color Contrast Checker](https://webaim.org/resources/contrastchecker/)  
 - [Tanaguru Contrast Finder](https://contrast-finder.tanaguru.com/) -- good for recommending better colors  
 - [WAVE Browswer Extensions](https://wave.webaim.org/extension/)  
-- For more information aboout Web Accessibility best practices please see [Web Accessibility Best Practices](https://upenn-libraries.github.io/Accessibility/) 
+- For more information about Web Accessibility best practices please see [Web Accessibility Best Practices](https://upenn-libraries.github.io/Accessibility/) 
 
 
 ***
