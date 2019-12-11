@@ -33,13 +33,13 @@ When choosing theme color is it important to consider color contrast ratios (see
 TODO: Explain how to figure out to change CSS for a specific element
 
 ### Web Accessibility tools
-[WebAIM Color Contrast Checker](https://webaim.org/resources/contrastchecker/)
-[Tanaguru Contrast Finder](https://contrast-finder.tanaguru.com/) -- good for recommending better colors
-[WAVE Browswer Extensions](https://wave.webaim.org/extension/)
+[WebAIM Color Contrast Checker](https://webaim.org/resources/contrastchecker/)  
+[Tanaguru Contrast Finder](https://contrast-finder.tanaguru.com/) -- good for recommending better colors  
+[WAVE Browswer Extensions](https://wave.webaim.org/extension/)  
 
 
 ***
 *Resources*
-- [Upenn Style Guide Color](https://home.www.upenn.edu/about/styleguide-color-type)
-- [CSS Variable](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties)
+- [Upenn Style Guide Color](https://home.www.upenn.edu/about/styleguide-color-type) 
+- [CSS Variable](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties) 
 - [Designing Accessible Color Systems](https://stripe.com/blog/accessible-color-systems)
