@@ -30,7 +30,7 @@ Here is an example of what the top of the theme.css file could look like.
 When choosing theme color is it important to consider color contrast ratios (see:[WebAIM Color Contrast Checker](https://webaim.org/resources/contrastchecker/)).
 
 
-TODO: 
+#### TODO: 
 - [ ] Explain how to figure out to change CSS for a specific element
 - [ ] Font section
 - [ ] Note about rouge syntax highlighter and poor color contrast 
