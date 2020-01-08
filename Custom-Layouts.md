@@ -4,6 +4,19 @@ Outstanding questions:
 
 - How granular do we have to get? Can we assume users will be able to customize layouts to some degree, or will they expect a layout for each individual task?
 
+#### Page
+
+The page layout can be used for any type of basic text file you want, including marketing or promotional material, guides for using tools or collections, schedules for events, biographies, etc. Pages take the following front matter:
+
+```
+---
+layout: page
+title: This is My Title
+permalink: /path-to-page/
+---
+```
+Then, write your content below the front matter in [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
+
 - Blog
     - individual post
     - info about author (name, bio? external website?)
