@@ -29,7 +29,7 @@ If you are unfamiliar with adjusting the font-family used in a CSS file please r
 ## Changing Colors
 All theme colors are defined as CSS variables at the top of the file. If you would like to edit the colors used in the site, you can edit the hex code which defines the color directly at the top so you do not need to find all uses of the variable.  
 
-The colors are defined using the [Upenn style guide colors](https://home.www.upenn.edu/about/styleguide). The main colors used in the file are denoted by '-primary' in the variable name. 
+The colors are defined using the [U. Penn style guide colors](https://home.www.upenn.edu/about/styleguide). The main colors used in the file are denoted by '-primary' in the variable name. 
 
 Here is an example of what the top of the theme.css file could look like. 
 ```
