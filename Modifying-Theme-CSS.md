@@ -4,11 +4,26 @@
 
 
 
-To change the CSS which defines the look and feel of the Jekyll site you can edit the colors and fonts defined in the main css file theme.css. The theme.css file is located in `/css/theme.css`. You should not edit the `bootstrap.min.css` or `syntax.css` files.
+To change the CSS which defines the look and feel of the Jekyll site you can edit the colors and fonts defined in the main css file `theme.css`. The `theme.css` file is located in `/css/theme.css`. You should not edit the `bootstrap.min.css` or `syntax.css` files.
 
 Most Changes that you need can be handled by simply changing the css variable that are located at the top of the `theme.css` file. For information about css variable please see: https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties
 
 ## Changing Fonts
+There are two fonts in use in the Jekyll site they both occur in the `theme.css` file.  
+
+```
+.navbar {
+  font-family: "Gentium Basic",serif; /* defines navbar  font */
+}
+```
+
+```
+:root {
+  --theme-textfont: 'Open Sans',serif; /* text and headings font */
+  ...
+}
+```
+If you are unfamiliar with adjusting the font-family used in a CSS file please refer to this [w3school documentation](https://www.w3schools.com/css/css_font.asp)
 
 
 ## Changing Colors
@@ -29,13 +44,17 @@ Here is an example of what the top of the theme.css file could look like.
 When choosing theme color is it important to consider color contrast ratios (see:[WebAIM Color Contrast Checker](https://webaim.org/resources/contrastchecker/)).
 
 
+## Changing Syntax Styling
+The css file `syntax.css` defines the syntax styling of code blocks in the Jekyll site. We copied a WCAG AA compliant colorful.css theme. To view demos of other WCAG AA compliant syntax style sheets and access the source code please refer to: https://maxchadwick.xyz/pygments-high-contrast-stylesheets/.
+
 ### How to Change Color of Specific Element
 
 
 
 #### TODO: 
 - [ ] Explain how to figure out to change CSS for a specific element
-- [ ] Font section
+- [x] Font section
+- [x] syntax.css
 
 ### Web Accessibility tools
 - [WebAIM Color Contrast Checker](https://webaim.org/resources/contrastchecker/)  
