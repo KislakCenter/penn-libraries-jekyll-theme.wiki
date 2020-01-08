@@ -29,7 +29,7 @@ If you are unfamiliar with adjusting the font-family used in a CSS file please r
 ## Changing Colors
 All theme colors are defined as CSS variables at the top of the file. If you would like to edit the colors used in the site, you can edit the hex code which defines the color directly at the top so you do not need to find all uses of the variable.  
 
-The colors are defined using the [U. Penn style guide colors](https://home.www.upenn.edu/about/styleguide). The main colors used in the file are denoted by '-primary' in the variable name. 
+The colors are defined using the [UPenn style guide colors](https://home.www.upenn.edu/about/styleguide). The main colors used in the file are denoted by '-primary' in the variable name. 
 
 Here is an example of what the top of the theme.css file could look like:
 ```
@@ -65,7 +65,7 @@ The css file `syntax.css` defines the syntax styling of code blocks in the Jekyl
 
 ***
 *Resources*
-- [Upenn Style Guide Color](https://home.www.upenn.edu/about/styleguide-color-type) 
+- [UPenn Style Guide Color](https://home.www.upenn.edu/about/styleguide-color-type) 
 - [CSS Variable](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties) 
 - [Designing Accessible Color Systems](https://stripe.com/blog/accessible-color-systems)
 - [CSS Selector Reference](https://www.w3schools.com/cssref/css_selectors.asp)
