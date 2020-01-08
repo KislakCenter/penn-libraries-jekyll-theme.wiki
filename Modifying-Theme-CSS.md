@@ -45,7 +45,7 @@ When choosing theme color is it important to consider color contrast ratios (see
 
 
 ## Changing Syntax Styling
-The css file `syntax.css` defines the syntax styling of code blocks in the Jekyll site. We copied a WCAG AA compliant colorful.css theme. To view demos of other WCAG AA compliant syntax style sheets and access the source code please refer to: https://maxchadwick.xyz/pygments-high-contrast-stylesheets/.
+The css file `syntax.css` defines the syntax styling of code blocks in the Jekyll site. We are using a WCAG AA compliant [colorful.css theme](https://github.com/mpchadwick/pygments-high-contrast-stylesheets/blob/gh-pages/colorful.css). To view demos of other WCAG AA compliant syntax style sheets and access their source code please refer to: https://maxchadwick.xyz/pygments-high-contrast-stylesheets/.
 
 ### How to Change Color of Specific Element
 
