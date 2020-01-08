@@ -31,7 +31,7 @@ All theme colors are defined as CSS variables at the top of the file. If you wou
 
 The colors are defined using the [U. Penn style guide colors](https://home.www.upenn.edu/about/styleguide). The main colors used in the file are denoted by '-primary' in the variable name. 
 
-Here is an example of what the top of the theme.css file could look like. 
+Here is an example of what the top of the theme.css file could look like:
 ```
 :root {
   --theme-textfont: 'Open Sans',serif;
