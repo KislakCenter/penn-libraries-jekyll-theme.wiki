@@ -34,12 +34,10 @@ author: sample_author
 If you are including authors, you will need to update the information in the authors.yml file, located in the _data directory. Enter authors in the file like such:
 
 ```
----
 bfranklin:
     name: Benjamin Franklin
 williampenn:
     name: William Penn
----
 ```
 
 The identifier you use in the blog post's front matter must match the identifier in the authors.yml file exactly. If you do not want author data to appear in your post, simply leave the author field out of the front matter.
