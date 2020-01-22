@@ -17,6 +17,9 @@ permalink: /path-to-page/
 ```
 Then, write your content below the front matter in [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
 
+#### Blog
+
+To create a blog post, save your file in the _posts directory. 
 - Blog
     - individual post
     - info about author (name, bio? external website?)
