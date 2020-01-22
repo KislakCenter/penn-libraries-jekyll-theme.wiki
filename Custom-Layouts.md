@@ -19,7 +19,31 @@ Then, write your content below the front matter in [Markdown](https://github.com
 
 #### Blog
 
-To create a blog post, save your file in the _posts directory. 
+To create a blog post, save your file in the _posts directory. File names should be saved in the following format with the date and the title: YYYY-MM-DD-this-is-my-title.md (for example, 2020-01-22-How-to-write-a-blog-post.md). Jekyll uses the data in your title to assign a date to the post and correctly sort the posts by date. 
+
+Blog posts should include the following front matter:
+
+```
+---
+layout: post
+title: "This is My Title"
+author: sample_author
+---
+```
+
+If you are including authors, you will need to update the information in the authors.yml file, located in the _data directory. Enter authors in the file like such:
+
+```
+---
+bfranklin:
+    name: Benjamin Franklin
+williampenn:
+    name: William Penn
+---
+```
+
+The identifier you use in the blog post's front matter must match the identifier in the authors.yml file exactly. If you do not want author data to appear in your post, simply leave the author field out of the front matter.
+
 - Blog
     - individual post
     - info about author (name, bio? external website?)
