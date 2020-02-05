@@ -45,7 +45,7 @@ layout: null
 ```
 
 
-## Create search.html
+### Create search.html
 
 Here is the code you can use with the default configuration. We have created a separate page for searching at this time, but it can also be configured into the header through a layouts option.
 
