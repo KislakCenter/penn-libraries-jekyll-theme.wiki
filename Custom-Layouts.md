@@ -36,11 +36,15 @@ If you are including authors, you will need to update the information in the aut
 ```
 bfranklin:
     name: Benjamin Franklin
+    pic: /images/path-to-file.jpg
+    bio: "Benjamin Franklin was really important!"
 williampenn:
     name: William Penn
+    pic: /images/path-to-file.png
+    bio: "William Penn founded Pennsylvania. Wow!"
 ```
 
-The identifier you use in the blog post's front matter must match the identifier in the authors.yml file exactly. If you do not want author data to appear in your post, simply leave the author field out of the front matter.
+The identifier you use in the blog post's front matter must match the identifier in the authors.yml file exactly. If you do not want author data to appear in your post, simply leave the author field out of the front matter. Author portraits should go in the "images" directory. If you don't want to include a portrait, just leave out the "pic: " field.
 
 - Blog
     - individual post
