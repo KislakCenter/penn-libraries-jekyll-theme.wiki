@@ -5,7 +5,7 @@
 
 To change the CSS which defines the look and feel of the Jekyll site you can edit the colors and fonts defined in the main css file `theme.css`. The `theme.css` file is located in `/css/theme.css`. You should not edit the `bootstrap.min.css` or `syntax.css` files.
 
-Basic changes can be handled by simply editing the css variables that are located at the top of the `theme.css` file. For information about css variables please see refer to the MDN web doc[Using CSS custom properties (variables)](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties)
+Basic changes can be handled by simply editing the css variables that are located at the top of the `theme.css` file. For information about css variables please see refer to the MDN web doc [Using CSS custom properties (variables)](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties)
 
 We have provided information and resources for changing the theme's font, colors, and code syntax styling. If you would like to make any additional changes but, do not have any prior experience with CSS we recommend consulting the MDN Web Doc [Debugging CSS](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Debugging_CSS)
 
